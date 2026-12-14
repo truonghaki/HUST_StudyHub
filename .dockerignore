@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!tsconfig.json
+!client/
+!client/**
+!server/
+!server/*.ts
+!server/catalog.json
+!output/
+!output/pdf/
+!output/pdf/mau-*.pdf

@@ -1,0 +1,26 @@
+# Private course research and unapproved inputs (never publish)
+/references/
+/sample-data/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+
+/var/
+/tmp/
+*.sqlite*
+__pycache__/
+/output/*.zip
+.vercel/
+/dist-vercel/
+/.github/modernize/
+/MASTER_PROMPT.txt
+/START_HERE.md
+/docs/MVP_MASTER_PLAN.md
+/docs/RESEARCH_EVIDENCE.md

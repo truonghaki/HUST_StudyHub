@@ -1,0 +1,14 @@
+{
+  "files": {
+    "includes": [
+      "client/**/*.ts",
+      "client/**/*.tsx",
+      "server/**/*.ts",
+      "tests/**/*.ts",
+      "!!tmp",
+      "!!dist",
+      "!!node_modules"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "lineWidth": 110 }
+}

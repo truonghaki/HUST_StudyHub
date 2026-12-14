@@ -1,0 +1,557 @@
+{
+  "courses": [
+    {
+      "id": "c0",
+      "code": "MAU001",
+      "name": "Giải tích 1",
+      "aliases": [
+        "GT1",
+        "calculus",
+        "đạo hàm"
+      ]
+    },
+    {
+      "id": "c1",
+      "code": "MAU002",
+      "name": "Cấu trúc dữ liệu và giải thuật",
+      "aliases": [
+        "CTDL",
+        "DSA",
+        "thuật toán"
+      ]
+    },
+    {
+      "id": "c2",
+      "code": "MAU003",
+      "name": "Đại số tuyến tính",
+      "aliases": [
+        "ĐSTT",
+        "ma trận"
+      ]
+    },
+    {
+      "id": "c3",
+      "code": "MAU004",
+      "name": "Vật lý đại cương 1",
+      "aliases": [
+        "VLĐC",
+        "cơ học"
+      ]
+    },
+    {
+      "id": "c4",
+      "code": "MAU005",
+      "name": "Xác suất thống kê",
+      "aliases": [
+        "XSTK",
+        "xác suất"
+      ]
+    },
+    {
+      "id": "c5",
+      "code": "MAU006",
+      "name": "Tin học đại cương",
+      "aliases": [
+        "THĐC",
+        "lập trình"
+      ]
+    },
+    {
+      "id": "c6",
+      "code": "MAU007",
+      "name": "Lý thuyết mạch",
+      "aliases": [
+        "LTM",
+        "điện"
+      ]
+    },
+    {
+      "id": "c7",
+      "code": "MAU008",
+      "name": "Học máy",
+      "aliases": [
+        "ML",
+        "machine learning"
+      ]
+    },
+    {
+      "id": "c8",
+      "code": "MAU009",
+      "name": "Công nghệ Web",
+      "aliases": [
+        "web",
+        "HTTP"
+      ]
+    },
+    {
+      "id": "c9",
+      "code": "MAU010",
+      "name": "Chương trình dịch",
+      "aliases": [
+        "compiler",
+        "token"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "mau-01",
+      "courseId": "c0",
+      "title": "Đề thi cuối kỳ Giải tích 1",
+      "keywords": [
+        "Đạo hàm và tiếp tuyến"
+      ],
+      "semester": "20251",
+      "yearLabel": "2025–2026",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-01.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-02",
+      "courseId": "c1",
+      "title": "Slide bài giảng Cấu trúc dữ liệu và giải thuật",
+      "keywords": [
+        "Ngăn xếp và hàng đợi"
+      ],
+      "semester": "20242",
+      "yearLabel": "2024–2025",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-02.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-03",
+      "courseId": "c2",
+      "title": "Tóm tắt Đại số tuyến tính",
+      "keywords": [
+        "Định thức ma trận"
+      ],
+      "semester": "20241",
+      "yearLabel": "2024–2025",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-03.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-04",
+      "courseId": "c3",
+      "title": "Đề thi giữa kỳ Vật lý đại cương 1",
+      "keywords": [
+        "Chuyển động thẳng"
+      ],
+      "semester": "20232",
+      "yearLabel": "2023–2024",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-04.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-05",
+      "courseId": "c4",
+      "title": "Slide bài giảng Xác suất thống kê",
+      "keywords": [
+        "Biến cố độc lập"
+      ],
+      "semester": "20231",
+      "yearLabel": "2023–2024",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-05.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-06",
+      "courseId": "c5",
+      "title": "Tóm tắt Tin học đại cương",
+      "keywords": [
+        "Vòng lặp"
+      ],
+      "semester": null,
+      "yearLabel": null,
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-06.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-07",
+      "courseId": "c6",
+      "title": "Đề thi cuối kỳ Lý thuyết mạch",
+      "keywords": [
+        "Mạch nối tiếp"
+      ],
+      "semester": "20251",
+      "yearLabel": "2025–2026",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-07.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-08",
+      "courseId": "c7",
+      "title": "Slide bài giảng Học máy",
+      "keywords": [
+        "Đánh giá mô hình"
+      ],
+      "semester": "20242",
+      "yearLabel": "2024–2025",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-08.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-09",
+      "courseId": "c8",
+      "title": "Tóm tắt Công nghệ Web",
+      "keywords": [
+        "Phương thức HTTP"
+      ],
+      "semester": "20241",
+      "yearLabel": "2024–2025",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-09.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-10",
+      "courseId": "c9",
+      "title": "Đề thi giữa kỳ Chương trình dịch",
+      "keywords": [
+        "Phân tích từ vựng"
+      ],
+      "semester": "20232",
+      "yearLabel": "2023–2024",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-10.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-11",
+      "courseId": "c0",
+      "title": "Slide bài giảng Giải tích 1",
+      "keywords": [
+        "Đạo hàm và tiếp tuyến"
+      ],
+      "semester": null,
+      "yearLabel": null,
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-11.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-12",
+      "courseId": "c1",
+      "title": "Tóm tắt Cấu trúc dữ liệu và giải thuật",
+      "keywords": [
+        "Ngăn xếp và hàng đợi"
+      ],
+      "semester": "20251",
+      "yearLabel": "2025–2026",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-12.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-13",
+      "courseId": "c2",
+      "title": "Đề thi cuối kỳ Đại số tuyến tính",
+      "keywords": [
+        "Định thức ma trận"
+      ],
+      "semester": "20242",
+      "yearLabel": "2024–2025",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-13.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-14",
+      "courseId": "c3",
+      "title": "Slide bài giảng Vật lý đại cương 1",
+      "keywords": [
+        "Chuyển động thẳng"
+      ],
+      "semester": "20241",
+      "yearLabel": "2024–2025",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-14.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-15",
+      "courseId": "c4",
+      "title": "Tóm tắt Xác suất thống kê",
+      "keywords": [
+        "Biến cố độc lập"
+      ],
+      "semester": "20232",
+      "yearLabel": "2023–2024",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-15.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-16",
+      "courseId": "c5",
+      "title": "Đề thi giữa kỳ Tin học đại cương",
+      "keywords": [
+        "Vòng lặp"
+      ],
+      "semester": "20231",
+      "yearLabel": "2023–2024",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-16.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-17",
+      "courseId": "c6",
+      "title": "Slide bài giảng Lý thuyết mạch",
+      "keywords": [
+        "Mạch nối tiếp"
+      ],
+      "semester": null,
+      "yearLabel": null,
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-17.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-18",
+      "courseId": "c7",
+      "title": "Tóm tắt Học máy",
+      "keywords": [
+        "Đánh giá mô hình"
+      ],
+      "semester": "20251",
+      "yearLabel": "2025–2026",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-18.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-19",
+      "courseId": "c8",
+      "title": "Đề thi cuối kỳ Công nghệ Web",
+      "keywords": [
+        "Phương thức HTTP"
+      ],
+      "semester": "20242",
+      "yearLabel": "2024–2025",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-19.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-20",
+      "courseId": "c9",
+      "title": "Slide bài giảng Chương trình dịch",
+      "keywords": [
+        "Phân tích từ vựng"
+      ],
+      "semester": "20241",
+      "yearLabel": "2024–2025",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-20.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-21",
+      "courseId": "c0",
+      "title": "Tóm tắt Giải tích 1",
+      "keywords": [
+        "Đạo hàm và tiếp tuyến"
+      ],
+      "semester": "20231",
+      "yearLabel": "2023–2024",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-21.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-22",
+      "courseId": "c1",
+      "title": "Đề thi giữa kỳ Cấu trúc dữ liệu và giải thuật",
+      "keywords": [
+        "Ngăn xếp và hàng đợi"
+      ],
+      "semester": null,
+      "yearLabel": null,
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-22.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-23",
+      "courseId": "c2",
+      "title": "Slide bài giảng Đại số tuyến tính",
+      "keywords": [
+        "Định thức ma trận"
+      ],
+      "semester": "20251",
+      "yearLabel": "2025–2026",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-23.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-24",
+      "courseId": "c3",
+      "title": "Tóm tắt Vật lý đại cương 1",
+      "keywords": [
+        "Chuyển động thẳng"
+      ],
+      "semester": "20242",
+      "yearLabel": "2024–2025",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-24.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-25",
+      "courseId": "c4",
+      "title": "Đề thi cuối kỳ Xác suất thống kê",
+      "keywords": [
+        "Biến cố độc lập"
+      ],
+      "semester": "20241",
+      "yearLabel": "2024–2025",
+      "type": "past_exam",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-25.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-26",
+      "courseId": "c5",
+      "title": "Slide bài giảng Tin học đại cương",
+      "keywords": [
+        "Vòng lặp"
+      ],
+      "semester": "20232",
+      "yearLabel": "2023–2024",
+      "type": "lecture_slides",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-26.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    },
+    {
+      "id": "mau-27",
+      "courseId": "c6",
+      "title": "Tóm tắt Lý thuyết mạch",
+      "keywords": [
+        "Mạch nối tiếp"
+      ],
+      "semester": "20231",
+      "yearLabel": "2023–2024",
+      "type": "summary",
+      "sourceLabel": "Nhóm B",
+      "sourceUrl": null,
+      "filePath": "mau-27.pdf",
+      "language": "Tiếng Việt",
+      "isDemo": true,
+      "permissionStatus": "synthetic"
+    }
+  ]
+}
